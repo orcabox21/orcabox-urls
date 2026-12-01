@@ -104,16 +104,16 @@
     "type": "builtin"
   },
   {
-    "url": "https://extramovies.actor",
+    "url": "https://extramoviess.cyou",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "extramovies",
     "internalName": "extramovies",
     "type": "builtin"
   },
   {
     "url": "https://banglaplex.biz",
-    "status": 1,
+    "status": 0,
     "version": 2,
     "name": "banglaplex",
     "internalName": "banglaplex",
@@ -336,9 +336,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://vegamovies21.co.in",
+    "url": "https://vegamovies22.co.in",
     "status": 1,
-    "version": 28,
+    "version": 29,
     "name": "vegamoviess",
     "internalName": "vegamoviess",
     "type": "builtin"
