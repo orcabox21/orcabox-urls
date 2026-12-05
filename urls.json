@@ -105,7 +105,7 @@
   },
   {
     "url": "https://extramoviess.cyou",
-    "status": 1,
+    "status": 0,
     "version": 3,
     "name": "extramovies",
     "internalName": "extramovies",
@@ -144,9 +144,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://tellyhd.eat",
+    "url": "https://tellyhd.cl",
     "status": 1,
-    "version": 12,
+    "version": 13,
     "name": "tellyhd",
     "internalName": "tellyhd",
     "type": "builtin"
@@ -329,16 +329,16 @@
   },
   {
     "url": "https://www.1flex.org",
-    "status": 1,
+    "status": 0,
     "version": 1,
     "name": "1flex",
     "internalName": "1flex",
     "type": "builtin"
   },
   {
-    "url": "https://vegamovies23.co.in",
+    "url": "https://vegamovies24.co.in",
     "status": 1,
-    "version": 30,
+    "version": 31,
     "name": "vegamoviess",
     "internalName": "vegamoviess",
     "type": "builtin"
@@ -368,9 +368,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://www.mp4moviez.observer",
+    "url": "https://www.mp4moviez.tours",
     "status": 1,
-    "version": 23,
+    "version": 24,
     "name": "mp4moviez",
     "internalName": "mp4moviez",
     "type": "builtin"
