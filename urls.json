@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://new5.moviesdrive.cyou",
-    "status": 0,
-    "version": 13,
+    "url": "https://new6.moviesdrive.cyou",
+    "status": 1,
+    "version": 14,
     "name": "moviesdrive",
     "internalName": "moviesdrive",
     "type": "builtin"
@@ -336,9 +336,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://vegamovies26.co.in",
+    "url": "https://vegamovies27.co.in",
     "status": 1,
-    "version": 33,
+    "version": 34,
     "name": "vegamoviess",
     "internalName": "vegamoviess",
     "type": "builtin"
