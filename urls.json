@@ -105,7 +105,7 @@
   },
   {
     "url": "https://extramoviess.cyou",
-    "status": 1,
+    "status": 0,
     "version": 3,
     "name": "extramovies",
     "internalName": "extramovies",
@@ -368,9 +368,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://www.mp4moviez11.mobi",
+    "url": "https://www.mp4moviez.software",
     "status": 1,
-    "version": 26,
+    "version": 27,
     "name": "mp4moviez",
     "internalName": "mp4moviez",
     "type": "builtin"
