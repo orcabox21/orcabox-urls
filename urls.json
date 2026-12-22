@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://new6.moviesdrive.cyou",
+    "url": "https://new7.moviesdrive.cyou",
     "status": 1,
-    "version": 14,
+    "version": 15,
     "name": "moviesdrive",
     "internalName": "moviesdrive",
     "type": "builtin"
@@ -80,9 +80,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://rogmovies.boats",
+    "url": "https://rogmovies.hair",
     "status": 1,
-    "version": 11,
+    "version": 12,
     "name": "rogmovies",
     "internalName": "rogmovies",
     "type": "builtin"
@@ -368,9 +368,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://www.mp4moviez.jetzt",
+    "url": "https://www.mp4moviez14.com",
     "status": 1,
-    "version": 30,
+    "version": 31,
     "name": "mp4moviez",
     "internalName": "mp4moviez",
     "type": "builtin"
