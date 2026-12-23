@@ -32,9 +32,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://new1.bollyflix.tours",
+    "url": "https://new.bollyflix.ng",
     "status": 1,
-    "version": 7,
+    "version": 8,
     "name": "bollyflix",
     "internalName": "bollyflix",
     "type": "builtin"
@@ -73,7 +73,7 @@
   },
   {
     "url": "https://vegamoviez.im",
-    "status": 0,
+    "status": 1,
     "version": 7,
     "name": "vegamovies",
     "internalName": "vegamovies",
