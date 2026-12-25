@@ -144,17 +144,17 @@
     "type": "builtin"
   },
   {
-    "url": "https://tellyhd.cz",
+    "url": "https://tellyhd.ceo",
     "status": 1,
-    "version": 15,
+    "version": 16,
     "name": "tellyhd",
     "internalName": "tellyhd",
     "type": "builtin"
   },
   {
-    "url": "https://filmyfly.immo",
+    "url": "https://filmyfly.eat",
     "status": 1,
-    "version": 4,
+    "version": 5,
     "name": "filmyfiy",
     "internalName": "filmyfiy",
     "type": "builtin"
@@ -168,9 +168,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://www.1tamilblasters.blog",
+    "url": "https://www.tamilblasters.store",
     "status": 1,
-    "version": 2,
+    "version": 3,
     "name": "tamilblasters",
     "internalName": "tamilblasters",
     "type": "builtin"
@@ -369,7 +369,7 @@
   },
   {
     "url": "https://www.mp4moviez14.in",
-    "status": 1,
+    "status": 0,
     "version": 32,
     "name": "mp4moviez",
     "internalName": "mp4moviez",
