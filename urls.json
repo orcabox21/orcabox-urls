@@ -41,7 +41,7 @@
   },
   {
     "url": "https://uhdmovies.ceo",
-    "status": 1,
+    "status": 0,
     "version": 5,
     "name": "UHDMovies",
     "internalName": "UHDMovies",
@@ -336,9 +336,9 @@
     "type": "builtin"
   },
   {
-    "url": "https://vegamovies32.co.in",
+    "url": "https://vegamovies34.co.in",
     "status": 1,
-    "version": 37,
+    "version": 38,
     "name": "vegamoviess",
     "internalName": "vegamoviess",
     "type": "builtin"
